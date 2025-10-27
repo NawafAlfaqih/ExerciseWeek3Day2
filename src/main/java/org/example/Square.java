@@ -2,14 +2,16 @@ package org.example;
 
 public class Square extends Rectangle {
 
-    public Square() {}
+    public Square() {
+        setLength(0);
+    }
 
     public Square(int side) {
-        super(side,side);
+        super(side,0);
     }
 
     public Square(int side, String color, boolean filled) {
-        super(side, side, color, filled);
+        super(side, 0, color, filled);
     }
 
     public double getSide() {
@@ -18,7 +20,6 @@ public class Square extends Rectangle {
 
     public void setSide(double side){
         setWidth(side);
-        setLength(side); //for only data to be correct when calling Rectangle's toString() method
     }
 
     public double getArea() {

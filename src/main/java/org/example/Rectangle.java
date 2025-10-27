@@ -46,6 +46,9 @@ public class Rectangle extends Shape {
     }
 
     public String toString() {
+        if(getLength() == 0)
+            return "A Rectangle with a side = "+ getWidth() +" which is a subclass of " +super.toString();
+
         return "A Rectangle with width = "+ getWidth() +" and length = "+ getLength() +" which is a subclass of " +super.toString();
     }
 }
